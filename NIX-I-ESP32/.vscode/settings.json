@@ -1,0 +1,16 @@
+{
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.currentSetup": "/Users/cc/.espressif/v5.5.3/esp-idf",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.port": "/dev/tty.usbmodem214101",
+  "idf.flashType": "UART",
+  "files.associations": {
+    "sdkconfig.h": "c"
+  },
+  "kiroAgent.configureMCP": "Disabled"
+}
